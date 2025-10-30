@@ -17,7 +17,6 @@
         header {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            padding: 1rem 0;
             text-align: center;
             position: sticky;
             top: 0;
@@ -46,21 +45,58 @@
             margin: 0 auto;
             padding: 20px;
         }
+        .profile-wrapper {
+          width: 100%;
+          display: flex;
+          justify-content: center;
+        }
 
-        .profile-pic {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid #fff;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-      display: block;
-      margin: 0 auto;
-      transition: transform 0.3s ease;
+        .profile-banner {
+      position: relative;
+      width: 100%;
+      max-width: 2000px;
+      margin: 0 ;
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      padding-bottom: 100px;
     }
 
-    .profile-pic:hover {
-      transform: scale(1.05);}
+    .banner-image {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .profile-picture {
+      position: absolute;
+      top: 240px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      background-color: #fff;
+    }
+
+    .profile-info {
+      text-align: center;
+      margin-top: 80px;
+      font-family: Arial, sans-serif;
+    }
+
+     .profile-info h2 {
+      margin: 0.5rem 0 0.2rem;
+    }
+
+    .profile-info p {
+      margin: 0;
+      color: #555;
+    }
 
 
         section {
